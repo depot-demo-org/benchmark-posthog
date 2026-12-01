@@ -12,7 +12,7 @@ jobs:
   setup:
     snapshot:
       image-name: phb-base
-      version: v2
+      version: v3
       with:
         version: v1.2.33
     steps:
